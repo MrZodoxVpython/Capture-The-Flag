@@ -1,0 +1,17 @@
+┌──(benjamin㉿wickman)-[~/Downloads/ctfIDN/LogAnalysis/[solv]LogAnalysis8]
+└─$ grep Apr 22 log3.txt | grep ssh 
+Apr 22 12:01:25 server1 sshd[2345]: Failed password for invalid user admin from 203.0.113.45 port 60222 ssh2
+Apr 22 12:01:30 server1 sshd[2345]: Failed password for invalid user root from 203.0.113.45 port 60223 ssh2
+Apr 22 12:01:35 server1 sshd[2345]: Failed password for invalid user test from 203.0.113.45 port 60224 ssh2
+Apr 22 12:01:40 server1 sshd[2347]: Accepted password for user1 from 198.51.100.23 port 51432 ssh2
+Apr 22 12:01:42 server1 sshd[2347]: pam_unix(sshd:session): session opened for user user1 by (uid=0)
+Apr 22 12:02:12 server1 sshd[2350]: Failed password for invalid user guest from 192.0.2.33 port 60225 ssh2
+Apr 22 12:03:08 server1 sshd[2360]: Failed password for root from 192.0.2.50 port 60226 ssh2
+Apr 22 12:03:15 server1 sshd[2360]: Failed password for root from 192.0.2.50 port 60227 ssh2
+Apr 22 12:03:20 server1 sshd[2365]: Accepted password for admin from 192.0.2.51 port 60228 ssh2
+Apr 22 12:03:23 server1 sshd[2365]: pam_unix(sshd:session): session opened for user admin by (uid=0)
+Apr 22 12:03:45 server1 sudo:    admin : TTY=pts/2 ; PWD=/root ; USER=root ; COMMAND=/usr/bin/vi /etc/ssh/sshd_config
+Apr 22 12:31:05 server1 sshd[3010]: Failed password for invalid user backup from 203.0.113.85 port 60235 ssh2
+Apr 22 12:31:10 server1 sshd[3010]: Failed password for invalid user backup from 203.0.113.85 port 60236 ssh2
+Apr 22 12:35:45 server1 sshd[3100]: Accepted password for user2 from 192.0.2.75 port 60240 ssh2
+Apr 22 12:35:50 server1 sshd[3100]: pam_unix(sshd:session): session opened for user user2 by (uid=0)

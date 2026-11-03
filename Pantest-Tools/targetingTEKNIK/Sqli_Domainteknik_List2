@@ -1,0 +1,24 @@
+https://teknik.trunojoyo.ac.id/events/?ical=1
+
+[16:00:58] [INFO] testing 'Generic UNION query (random number) - 1 to 10 columns'
+[16:01:27] [WARNING] parameter 'Host' does not seem to be injectable
+[16:01:27] [ERROR] all tested parameters do not appear to be injectable. If you suspect that there is some kind of protection mechanism involved (e.g. WAF) maybe you could try to use option '--tamper' (e.g. '--tamper=space2comment') and/or switch '--random-agent', skipping to the next target                                                                                   
+[2/7] URL:
+
+
+https://teknik.trunojoyo.ac.id/wp-json/oembed/1.0/embed?url=https://teknik.trunojoyo.ac.id/
+
+https://teknik.trunojoyo.ac.id/?p=6047
+
+https://teknik.trunojoyo.ac.id/feed/?attachment_id=326
+
+https://teknik.trunojoyo.ac.id/wp-json/tribe/events/v1/events/?tags=tte
+
+https://teknik.trunojoyo.ac.id/events/list/?eventDisplay=past
+
+https://teknik.trunojoyo.ac.id/wp-login.php?action=lostpassword
+
+
+
+
+https://teknik.trunojoyo.ac.id/wp-json/wp/v2/posts?per_page=100

@@ -1,0 +1,2344 @@
+xsser -u "https://teknik.trunojoyo.ac.id" -c -v > xss
+===========================================================================
+
+XSSer v1.8[4]: "The HiV€!" - (https://xsser.03c8.net) - 2010/2021 -> by psy
+
+===========================================================================
+Testing [XSS from CRAWLER]...
+===========================================================================
+
+[Info] Crawlering TARGET: https://teknik.trunojoyo.ac.id 
+
+   - Max. limit: 50 
+   - Deep level: 2
+
+[Info] Found enough results... calling all mosquitoes to home!
+
+-------------------------
+
+[Info] Mosquitoes have found: [ 60 ] possible attacking vector(s)
+
+   - https://teknik.trunojoyo.ac.id
+   - https://teknik.trunojoyo.ac.id/about-us
+   - https://teknik.trunojoyo.ac.id/sekilas
+   - https://teknik.trunojoyo.ac.id/struktur-organisasi-dan-pimpinan-fakultas
+   - https://teknik.trunojoyo.ac.id/pimpinan-fakultas
+   - https://teknik.trunojoyo.ac.id/renstra-renop
+   - https://teknik.trunojoyo.ac.id/dosen-fakultas-teknik
+   - https://teknik.trunojoyo.ac.id/dosen-teknik-industri
+   - https://teknik.trunojoyo.ac.id/dosen-teknik-mesin
+   - https://teknik.trunojoyo.ac.id/dosen-teknik-informatika
+   - https://teknik.trunojoyo.ac.id/dosen-sistem-informasi
+   - https://teknik.trunojoyo.ac.id/dosen-teknik-elektro
+   - https://teknik.trunojoyo.ac.id/dosen-teknik-mekatronika
+   - https://teknik.trunojoyo.ac.id/tenaga-kependidikan
+   - https://teknik.trunojoyo.ac.id/teknik-mesin-3
+   - https://teknik.trunojoyo.ac.id/teknik-industri-3
+   - https://teknik.trunojoyo.ac.id/teknik-elektro-2
+   - https://teknik.trunojoyo.ac.id/teknik-mekatronika-2
+   - https://teknik.trunojoyo.ac.id/sistem-informasi-2
+   - https://teknik.trunojoyo.ac.id/teknik-informatika-2
+   - https://fttrunojoyo.perpustakaan.co.id
+   - https://drive.google.com/file/d/13vrMWMRLc51yaZPqJw_wBPAgRqiH0315/view?usp=XSS
+   - https://drive.google.com/file/d/1p0IjDah2BT7MSg4DPSarLJhbYSVP8lOx/view?usp=XSS
+   - https://drive.google.com/file/d/1xThmCp00FGmAWC0O4-j2mjnNtQJN0sAs/view?usp=XSS
+   - https://drive.google.com/file/d/1dv65FxClUVDwuKsfdsHH4b1oUXKFOVlB/view?usp=XSS
+   - https://drive.google.com/file/d/1_pmcEum54gkq6vjk9b-iaKY-ZXBhDHn-/view?usp=XSS
+   - https://drive.google.com/file/d/1Q5Tka6Bf6YmhtSeu076q0Ra59EBkgGJE/view?usp=XSS
+   - https://drive.google.com/file/d/1tapXtJzCC-JanwS2-voGJ9D8fWAI90wD/view
+   - https://drive.google.com/file/d/1z2C6jLcRvjd8hZldgq3x6HfO3smiUqd0/view
+   - https://drive.google.com/file/d/1bnBaqS95PjhO4PFwhml6DHNYnTzwONp7/view
+   - https://drive.google.com/file/d/1MAx_-DkOkhIzV6Jcokh-16vitnIzWKrZ/view
+   - https://teknik.trunojoyo.ac.id/administrasi
+   - https://teknik.trunojoyo.ac.id/kalender-akademik
+   - https://teknik.trunojoyo.ac.id/status-akreditasi
+   - https://teknik.trunojoyo.ac.id/dokumen
+   - https://teknik.trunojoyo.ac.id/dokumen-akreditasi
+   - https://bemft.trunojoyo.ac.id/?m=XSS
+   - https://teknik.trunojoyo.ac.id/dokumen/'b'/drive.google.com/file/d/1dv65FxClUVDwuKsfdsHH4b1oUXKFOVlB/view?usp=XSS
+   - https://www.instagram.com/bemftutm?igsh=XSS
+   - https://bemft.trunojoyo.ac.id/2025/03/kurangi-sampah-di-bulan-ramadhan-bem-ft.html
+   - https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/03/kurangi-sampah-di-bulan-ramadhan-bem-ft.html\'
+   - https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/03/basic-of-trainer-cetak-kepengurusan-bem.html\'
+   - https://bemft.trunojoyo.ac.id/2025/03/basic-of-trainer-cetak-kepengurusan-bem.html
+   - https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/02/badan-eksekutif-mahasiswa-fakultas.html\'
+   - https://bemft.trunojoyo.ac.id/2025/02/badan-eksekutif-mahasiswa-fakultas.html
+   - https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-besar.html\'
+   - https://bemft.trunojoyo.ac.id/2024/08/penugasan-besar.html
+   - https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-hari-ketiga.html\'
+   - https://bemft.trunojoyo.ac.id/2024/08/penugasan-hari-ketiga.html
+   - https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html\'
+   - https://bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html
+   - https://bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat"b
+   - https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html
+   - https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-hari-pertama.html\'
+   - https://bemft.trunojoyo.ac.id/2024/08/penugasan-hari-pertama.html
+   - https://bemft.trunojoyo.ac.id/search?updated-max=XSS&max-results=7
+   - https://bemft.trunojoyo.ac.id/search?updated-max=2024-08-07T18%3A21%3A00%2B07%3A00&max-results=XSS
+   - https://bemft.trunojoyo.ac.id/\'https:/www.blogger.com/profile/13662322144973538328\'
+   - https://www.blogger.com/profile/13662322144973538328
+   - https://bemft.trunojoyo.ac.id/2025/03
+
+===========================================================================
+[*] Test: [ 1/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ a9985e9186e5f0408b58088f7e47f86e ] : [ https://bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html/">a9985e9186e5f0408b58088f7e47f86e
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ a9985e9186e5f0408b58088f7e47f86e ] : [ https://bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 2/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/dosen-fakultas-teknik/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 224011531caaec6cee33a89f4a61c11b ] : [ https://teknik.trunojoyo.ac.id/dosen-fakultas-teknik/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/dosen-fakultas-teknik/">224011531caaec6cee33a89f4a61c11b
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 224011531caaec6cee33a89f4a61c11b ] : [ https://teknik.trunojoyo.ac.id/dosen-fakultas-teknik/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 3/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/dosen-teknik-mesin/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ f4423bc275dee5820e04d752f3b25cbb ] : [ https://teknik.trunojoyo.ac.id/dosen-teknik-mesin/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/dosen-teknik-mesin/">f4423bc275dee5820e04d752f3b25cbb
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ f4423bc275dee5820e04d752f3b25cbb ] : [ https://teknik.trunojoyo.ac.id/dosen-teknik-mesin/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 4/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/02/badan-eksekutif-mahasiswa-fakultas.html\'/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 6cf5ef2ed238bf7e4527ab2cc1ddf05d ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/02/badan-eksekutif-mahasiswa-fakultas.html\'/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/02/badan-eksekutif-mahasiswa-fakultas.html\'/">6cf5ef2ed238bf7e4527ab2cc1ddf05d
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 6cf5ef2ed238bf7e4527ab2cc1ddf05d ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/02/badan-eksekutif-mahasiswa-fakultas.html\'/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 5/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://drive.google.com/file/d/1MAx_-DkOkhIzV6Jcokh-16vitnIzWKrZ/view/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 52015412dad0816951069784a81ccf8b ] : [ https://drive.google.com/file/d/1MAx_-DkOkhIzV6Jcokh-16vitnIzWKrZ/view/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://drive.google.com/file/d/1MAx_-DkOkhIzV6Jcokh-16vitnIzWKrZ/view/">52015412dad0816951069784a81ccf8b
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 52015412dad0816951069784a81ccf8b ] : [ https://drive.google.com/file/d/1MAx_-DkOkhIzV6Jcokh-16vitnIzWKrZ/view/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 6/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/2024/08/penugasan-besar.html/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ f43ad6acb66de9e8247d1a62d71397ae ] : [ https://bemft.trunojoyo.ac.id/2024/08/penugasan-besar.html/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/2024/08/penugasan-besar.html/">f43ad6acb66de9e8247d1a62d71397ae
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ f43ad6acb66de9e8247d1a62d71397ae ] : [ https://bemft.trunojoyo.ac.id/2024/08/penugasan-besar.html/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 7/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/search?updated-max=XSS&max-results=7 ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ f4232398ecf434c1618c810f8e8251c4 ] : [ updated-max ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/search?updated-max=%22%3Ef4232398ecf434c1618c810f8e8251c4&max-results=7
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ f4232398ecf434c1618c810f8e8251c4 ] : [ updated-max ]
+
+===========================================================================
+[*] Test: [ 8/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/teknik-informatika-2/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ d3dba62aa3e67ca7abd49c49f176565b ] : [ https://teknik.trunojoyo.ac.id/teknik-informatika-2/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/teknik-informatika-2/">d3dba62aa3e67ca7abd49c49f176565b
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ d3dba62aa3e67ca7abd49c49f176565b ] : [ https://teknik.trunojoyo.ac.id/teknik-informatika-2/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 9/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/renstra-renop/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 753d357b9e689591aed500bef70fb69d ] : [ https://teknik.trunojoyo.ac.id/renstra-renop/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/renstra-renop/">753d357b9e689591aed500bef70fb69d
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 753d357b9e689591aed500bef70fb69d ] : [ https://teknik.trunojoyo.ac.id/renstra-renop/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 10/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/dosen-sistem-informasi/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 7f331c1d78c64748b31df7d87c30fe20 ] : [ https://teknik.trunojoyo.ac.id/dosen-sistem-informasi/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/dosen-sistem-informasi/">7f331c1d78c64748b31df7d87c30fe20
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 7f331c1d78c64748b31df7d87c30fe20 ] : [ https://teknik.trunojoyo.ac.id/dosen-sistem-informasi/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 11/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://drive.google.com/file/d/1_pmcEum54gkq6vjk9b-iaKY-ZXBhDHn-/view?usp=XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 523a810e7c9ca578affc721ea8549c19 ] : [ usp ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://drive.google.com/file/d/1_pmcEum54gkq6vjk9b-iaKY-ZXBhDHn-/view?usp=%22%3E523a810e7c9ca578affc721ea8549c19
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+[Info] Reply looks like a 'false positive' -> [DISCARDING!]
+
+ [NOT FOUND] -> [ 523a810e7c9ca578affc721ea8549c19 ] : [ usp ]
+
+===========================================================================
+[*] Test: [ 12/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/struktur-organisasi-dan-pimpinan-fakultas/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 70999431421273300bd69e7048015094 ] : [ https://teknik.trunojoyo.ac.id/struktur-organisasi-dan-pimpinan-fakultas/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/struktur-organisasi-dan-pimpinan-fakultas/">70999431421273300bd69e7048015094
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 70999431421273300bd69e7048015094 ] : [ https://teknik.trunojoyo.ac.id/struktur-organisasi-dan-pimpinan-fakultas/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 13/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 6491868fadbd1cc26f37416bfcaf220e ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html/">6491868fadbd1cc26f37416bfcaf220e
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 6491868fadbd1cc26f37416bfcaf220e ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 14/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/2024/08/penugasan-hari-pertama.html/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 9636a23fb32299b441c2a41dda06cdec ] : [ https://bemft.trunojoyo.ac.id/2024/08/penugasan-hari-pertama.html/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/2024/08/penugasan-hari-pertama.html/">9636a23fb32299b441c2a41dda06cdec
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 9636a23fb32299b441c2a41dda06cdec ] : [ https://bemft.trunojoyo.ac.id/2024/08/penugasan-hari-pertama.html/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 15/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://drive.google.com/file/d/1p0IjDah2BT7MSg4DPSarLJhbYSVP8lOx/view?usp=XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 0d68de748184b76cfc22314e3d4a64a3 ] : [ usp ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://drive.google.com/file/d/1p0IjDah2BT7MSg4DPSarLJhbYSVP8lOx/view?usp=%22%3E0d68de748184b76cfc22314e3d4a64a3
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+[Info] Reply looks like a 'false positive' -> [DISCARDING!]
+
+ [NOT FOUND] -> [ 0d68de748184b76cfc22314e3d4a64a3 ] : [ usp ]
+
+===========================================================================
+[*] Test: [ 16/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://drive.google.com/file/d/1bnBaqS95PjhO4PFwhml6DHNYnTzwONp7/view/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 8c608f25154a31e060b6d7b96159e27d ] : [ https://drive.google.com/file/d/1bnBaqS95PjhO4PFwhml6DHNYnTzwONp7/view/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://drive.google.com/file/d/1bnBaqS95PjhO4PFwhml6DHNYnTzwONp7/view/">8c608f25154a31e060b6d7b96159e27d
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 8c608f25154a31e060b6d7b96159e27d ] : [ https://drive.google.com/file/d/1bnBaqS95PjhO4PFwhml6DHNYnTzwONp7/view/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 17/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/teknik-mekatronika-2/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 724ad3b990717b97c12cc6619ca32d6f ] : [ https://teknik.trunojoyo.ac.id/teknik-mekatronika-2/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/teknik-mekatronika-2/">724ad3b990717b97c12cc6619ca32d6f
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 724ad3b990717b97c12cc6619ca32d6f ] : [ https://teknik.trunojoyo.ac.id/teknik-mekatronika-2/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 18/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/\'https:/www.blogger.com/profile/13662322144973538328\'/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 755159d5070dd05553f243165990c881 ] : [ https://bemft.trunojoyo.ac.id/\'https:/www.blogger.com/profile/13662322144973538328\'/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/\'https:/www.blogger.com/profile/13662322144973538328\'/">755159d5070dd05553f243165990c881
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 755159d5070dd05553f243165990c881 ] : [ https://bemft.trunojoyo.ac.id/\'https:/www.blogger.com/profile/13662322144973538328\'/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 19/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/2025/03/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ ccbeeba8cd5dde6c566dffac3a131747 ] : [ https://bemft.trunojoyo.ac.id/2025/03/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/2025/03/">ccbeeba8cd5dde6c566dffac3a131747
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ ccbeeba8cd5dde6c566dffac3a131747 ] : [ https://bemft.trunojoyo.ac.id/2025/03/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 20/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/dosen-teknik-mekatronika/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 82978b14340288fa822ae868f0ff3883 ] : [ https://teknik.trunojoyo.ac.id/dosen-teknik-mekatronika/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/dosen-teknik-mekatronika/">82978b14340288fa822ae868f0ff3883
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 82978b14340288fa822ae868f0ff3883 ] : [ https://teknik.trunojoyo.ac.id/dosen-teknik-mekatronika/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 21/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://fttrunojoyo.perpustakaan.co.id/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 4614b7b972257e26c6916caf3b0c6aca ] : [ https://fttrunojoyo.perpustakaan.co.id/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://fttrunojoyo.perpustakaan.co.id/">4614b7b972257e26c6916caf3b0c6aca
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 4614b7b972257e26c6916caf3b0c6aca ] : [ https://fttrunojoyo.perpustakaan.co.id/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 22/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://drive.google.com/file/d/13vrMWMRLc51yaZPqJw_wBPAgRqiH0315/view?usp=XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 6a192bfb1472091fd6e20746bec14047 ] : [ usp ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://drive.google.com/file/d/13vrMWMRLc51yaZPqJw_wBPAgRqiH0315/view?usp=%22%3E6a192bfb1472091fd6e20746bec14047
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+[Info] Reply looks like a 'false positive' -> [DISCARDING!]
+
+ [NOT FOUND] -> [ 6a192bfb1472091fd6e20746bec14047 ] : [ usp ]
+
+===========================================================================
+[*] Test: [ 23/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://drive.google.com/file/d/1tapXtJzCC-JanwS2-voGJ9D8fWAI90wD/view/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 7b2972fa5d75f940b9e54ec2d117c115 ] : [ https://drive.google.com/file/d/1tapXtJzCC-JanwS2-voGJ9D8fWAI90wD/view/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://drive.google.com/file/d/1tapXtJzCC-JanwS2-voGJ9D8fWAI90wD/view/">7b2972fa5d75f940b9e54ec2d117c115
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 7b2972fa5d75f940b9e54ec2d117c115 ] : [ https://drive.google.com/file/d/1tapXtJzCC-JanwS2-voGJ9D8fWAI90wD/view/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 24/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/teknik-industri-3/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 97f9d22a6c5ec6b02a5caa223e6de281 ] : [ https://teknik.trunojoyo.ac.id/teknik-industri-3/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/teknik-industri-3/">97f9d22a6c5ec6b02a5caa223e6de281
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 97f9d22a6c5ec6b02a5caa223e6de281 ] : [ https://teknik.trunojoyo.ac.id/teknik-industri-3/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 25/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-besar.html\'/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 8be334fa8cf3b97db2242cad4a271039 ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-besar.html\'/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-besar.html\'/">8be334fa8cf3b97db2242cad4a271039
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 8be334fa8cf3b97db2242cad4a271039 ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-besar.html\'/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 26/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/sekilas/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ a4f0c7019718c4503a56d82dc7d726e3 ] : [ https://teknik.trunojoyo.ac.id/sekilas/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/sekilas/">a4f0c7019718c4503a56d82dc7d726e3
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ a4f0c7019718c4503a56d82dc7d726e3 ] : [ https://teknik.trunojoyo.ac.id/sekilas/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 27/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/dosen-teknik-industri/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 6b8c7e0849bd1af5403904b8a9c87ae7 ] : [ https://teknik.trunojoyo.ac.id/dosen-teknik-industri/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/dosen-teknik-industri/">6b8c7e0849bd1af5403904b8a9c87ae7
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 6b8c7e0849bd1af5403904b8a9c87ae7 ] : [ https://teknik.trunojoyo.ac.id/dosen-teknik-industri/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 28/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/search?updated-max=2024-08-07T18%3A21%3A00%2B07%3A00&max-results=XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 744d2dc89eb323873efa4aea71cc1d3f ] : [ max-results ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/search?updated-max=2024-08-07T18%3A21%3A00%2B07%3A00&max-results=%22%3E744d2dc89eb323873efa4aea71cc1d3f
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 744d2dc89eb323873efa4aea71cc1d3f ] : [ max-results ]
+
+===========================================================================
+[*] Test: [ 29/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://drive.google.com/file/d/1xThmCp00FGmAWC0O4-j2mjnNtQJN0sAs/view?usp=XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 41f884f63d5e16b3d172ce76d10757f5 ] : [ usp ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://drive.google.com/file/d/1xThmCp00FGmAWC0O4-j2mjnNtQJN0sAs/view?usp=%22%3E41f884f63d5e16b3d172ce76d10757f5
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+[Info] Reply looks like a 'false positive' -> [DISCARDING!]
+
+ [NOT FOUND] -> [ 41f884f63d5e16b3d172ce76d10757f5 ] : [ usp ]
+
+===========================================================================
+[*] Test: [ 30/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/dosen-teknik-informatika/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 08a2730c82f130d11ba211ab7aac0057 ] : [ https://teknik.trunojoyo.ac.id/dosen-teknik-informatika/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/dosen-teknik-informatika/">08a2730c82f130d11ba211ab7aac0057
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 08a2730c82f130d11ba211ab7aac0057 ] : [ https://teknik.trunojoyo.ac.id/dosen-teknik-informatika/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 31/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/administrasi/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 84d5e296916624820644c26447730f9f ] : [ https://teknik.trunojoyo.ac.id/administrasi/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/administrasi/">84d5e296916624820644c26447730f9f
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 84d5e296916624820644c26447730f9f ] : [ https://teknik.trunojoyo.ac.id/administrasi/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 32/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat"b/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 4fbe8bd9b18b2c452ab5c296bf21f022 ] : [ https://bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat"b/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat"b/">4fbe8bd9b18b2c452ab5c296bf21f022
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 4fbe8bd9b18b2c452ab5c296bf21f022 ] : [ https://bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat"b/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 33/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/?m=XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ b34efc0e077c2f77678aaf81f9864671 ] : [ m ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/?m=%22%3Eb34efc0e077c2f77678aaf81f9864671
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ b34efc0e077c2f77678aaf81f9864671 ] : [ m ]
+
+===========================================================================
+[*] Test: [ 34/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/teknik-mesin-3/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ ae975230ea64ba8392ebe33f0d27ebff ] : [ https://teknik.trunojoyo.ac.id/teknik-mesin-3/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/teknik-mesin-3/">ae975230ea64ba8392ebe33f0d27ebff
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ ae975230ea64ba8392ebe33f0d27ebff ] : [ https://teknik.trunojoyo.ac.id/teknik-mesin-3/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 35/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/2025/03/basic-of-trainer-cetak-kepengurusan-bem.html/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ df25fb97f1627a73ddc356290d10aec6 ] : [ https://bemft.trunojoyo.ac.id/2025/03/basic-of-trainer-cetak-kepengurusan-bem.html/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/2025/03/basic-of-trainer-cetak-kepengurusan-bem.html/">df25fb97f1627a73ddc356290d10aec6
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ df25fb97f1627a73ddc356290d10aec6 ] : [ https://bemft.trunojoyo.ac.id/2025/03/basic-of-trainer-cetak-kepengurusan-bem.html/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 36/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/dokumen/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 2b296f6bdddff114770c7637d231773f ] : [ https://teknik.trunojoyo.ac.id/dokumen/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/dokumen/">2b296f6bdddff114770c7637d231773f
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 2b296f6bdddff114770c7637d231773f ] : [ https://teknik.trunojoyo.ac.id/dokumen/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 37/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/sistem-informasi-2/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ b9e3075a981786fb8b35b0114ddeee30 ] : [ https://teknik.trunojoyo.ac.id/sistem-informasi-2/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/sistem-informasi-2/">b9e3075a981786fb8b35b0114ddeee30
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ b9e3075a981786fb8b35b0114ddeee30 ] : [ https://teknik.trunojoyo.ac.id/sistem-informasi-2/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 38/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-hari-pertama.html\'/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 026215949e1acc0d338be4a333655cbc ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-hari-pertama.html\'/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-hari-pertama.html\'/">026215949e1acc0d338be4a333655cbc
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 026215949e1acc0d338be4a333655cbc ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-hari-pertama.html\'/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 39/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-hari-ketiga.html\'/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 09c0948865d167134dc8b25f0b551447 ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-hari-ketiga.html\'/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-hari-ketiga.html\'/">09c0948865d167134dc8b25f0b551447
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 09c0948865d167134dc8b25f0b551447 ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/penugasan-hari-ketiga.html\'/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 40/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/03/kurangi-sampah-di-bulan-ramadhan-bem-ft.html\'/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ cf6dd2c664b4d27cbf05c77f3c91c164 ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/03/kurangi-sampah-di-bulan-ramadhan-bem-ft.html\'/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/03/kurangi-sampah-di-bulan-ramadhan-bem-ft.html\'/">cf6dd2c664b4d27cbf05c77f3c91c164
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ cf6dd2c664b4d27cbf05c77f3c91c164 ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/03/kurangi-sampah-di-bulan-ramadhan-bem-ft.html\'/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 41/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/teknik-elektro-2/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 058e7d787976dd75147dd07cb10354d1 ] : [ https://teknik.trunojoyo.ac.id/teknik-elektro-2/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/teknik-elektro-2/">058e7d787976dd75147dd07cb10354d1
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 058e7d787976dd75147dd07cb10354d1 ] : [ https://teknik.trunojoyo.ac.id/teknik-elektro-2/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 42/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ fa1a070ebb8c24cff633e11f51564caa ] : [ https://teknik.trunojoyo.ac.id/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/">fa1a070ebb8c24cff633e11f51564caa
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ fa1a070ebb8c24cff633e11f51564caa ] : [ https://teknik.trunojoyo.ac.id/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 43/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/03/basic-of-trainer-cetak-kepengurusan-bem.html\'/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 00c3b9288c59ed3ddf0090c1261a1514 ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/03/basic-of-trainer-cetak-kepengurusan-bem.html\'/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/03/basic-of-trainer-cetak-kepengurusan-bem.html\'/">00c3b9288c59ed3ddf0090c1261a1514
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 00c3b9288c59ed3ddf0090c1261a1514 ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2025/03/basic-of-trainer-cetak-kepengurusan-bem.html\'/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 44/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://drive.google.com/file/d/1z2C6jLcRvjd8hZldgq3x6HfO3smiUqd0/view/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ ecdbbac4e6df9f10b6d072f00b5920f6 ] : [ https://drive.google.com/file/d/1z2C6jLcRvjd8hZldgq3x6HfO3smiUqd0/view/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://drive.google.com/file/d/1z2C6jLcRvjd8hZldgq3x6HfO3smiUqd0/view/">ecdbbac4e6df9f10b6d072f00b5920f6
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ ecdbbac4e6df9f10b6d072f00b5920f6 ] : [ https://drive.google.com/file/d/1z2C6jLcRvjd8hZldgq3x6HfO3smiUqd0/view/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 45/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/pimpinan-fakultas/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 70a0d960a226c67a6b30e7c7f29777c1 ] : [ https://teknik.trunojoyo.ac.id/pimpinan-fakultas/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/pimpinan-fakultas/">70a0d960a226c67a6b30e7c7f29777c1
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 70a0d960a226c67a6b30e7c7f29777c1 ] : [ https://teknik.trunojoyo.ac.id/pimpinan-fakultas/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 46/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/about-us/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 4b22ecf8c68b830da803d24ecff70bf4 ] : [ https://teknik.trunojoyo.ac.id/about-us/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/about-us/">4b22ecf8c68b830da803d24ecff70bf4
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 4b22ecf8c68b830da803d24ecff70bf4 ] : [ https://teknik.trunojoyo.ac.id/about-us/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 47/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/2024/08/penugasan-hari-ketiga.html/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 4da32a3ba7155539648c915e1592c073 ] : [ https://bemft.trunojoyo.ac.id/2024/08/penugasan-hari-ketiga.html/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/2024/08/penugasan-hari-ketiga.html/">4da32a3ba7155539648c915e1592c073
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 4da32a3ba7155539648c915e1592c073 ] : [ https://bemft.trunojoyo.ac.id/2024/08/penugasan-hari-ketiga.html/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 48/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/dosen-teknik-elektro/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ ec9628aee3089ba9ea0ab2edf0d46997 ] : [ https://teknik.trunojoyo.ac.id/dosen-teknik-elektro/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/dosen-teknik-elektro/">ec9628aee3089ba9ea0ab2edf0d46997
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ ec9628aee3089ba9ea0ab2edf0d46997 ] : [ https://teknik.trunojoyo.ac.id/dosen-teknik-elektro/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 49/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://drive.google.com/file/d/1dv65FxClUVDwuKsfdsHH4b1oUXKFOVlB/view?usp=XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 89c9ff1c9b3a055eb509cde45ca546cc ] : [ usp ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://drive.google.com/file/d/1dv65FxClUVDwuKsfdsHH4b1oUXKFOVlB/view?usp=%22%3E89c9ff1c9b3a055eb509cde45ca546cc
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+[Info] Reply looks like a 'false positive' -> [DISCARDING!]
+
+ [NOT FOUND] -> [ 89c9ff1c9b3a055eb509cde45ca546cc ] : [ usp ]
+
+===========================================================================
+[*] Test: [ 50/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html\'/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 606f4ad15a3a934842520e4eec398aa5 ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html\'/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html\'/">606f4ad15a3a934842520e4eec398aa5
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 606f4ad15a3a934842520e4eec398aa5 ] : [ https://bemft.trunojoyo.ac.id/\'https:/bemft.trunojoyo.ac.id/2024/08/maba-pesona-xxv-penugasan-besar-membuat.html\'/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 51/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/dokumen-akreditasi/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 13b25a5646e589d598bbc1ed54c45877 ] : [ https://teknik.trunojoyo.ac.id/dokumen-akreditasi/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/dokumen-akreditasi/">13b25a5646e589d598bbc1ed54c45877
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 13b25a5646e589d598bbc1ed54c45877 ] : [ https://teknik.trunojoyo.ac.id/dokumen-akreditasi/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 52/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/kalender-akademik/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 4535f6ea3771db31fdd48d46ca644416 ] : [ https://teknik.trunojoyo.ac.id/kalender-akademik/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/kalender-akademik/">4535f6ea3771db31fdd48d46ca644416
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 4535f6ea3771db31fdd48d46ca644416 ] : [ https://teknik.trunojoyo.ac.id/kalender-akademik/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 53/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://www.instagram.com/bemftutm?igsh=XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ a39c5bef07414110df4f3c1adbab9537 ] : [ igsh ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://www.instagram.com/bemftutm?igsh=%22%3Ea39c5bef07414110df4f3c1adbab9537
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ a39c5bef07414110df4f3c1adbab9537 ] : [ igsh ]
+
+===========================================================================
+[*] Test: [ 54/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/2025/03/kurangi-sampah-di-bulan-ramadhan-bem-ft.html/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 43345c0e5fca6d3d259ee58671afa38a ] : [ https://bemft.trunojoyo.ac.id/2025/03/kurangi-sampah-di-bulan-ramadhan-bem-ft.html/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/2025/03/kurangi-sampah-di-bulan-ramadhan-bem-ft.html/">43345c0e5fca6d3d259ee58671afa38a
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 43345c0e5fca6d3d259ee58671afa38a ] : [ https://bemft.trunojoyo.ac.id/2025/03/kurangi-sampah-di-bulan-ramadhan-bem-ft.html/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 55/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/dokumen/'b'/drive.google.com/file/d/1dv65FxClUVDwuKsfdsHH4b1oUXKFOVlB/view?usp=XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 9515e3825385e0ae003d9fc87f6b32a1 ] : [ usp ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/dokumen/'b'/drive.google.com/file/d/1dv65FxClUVDwuKsfdsHH4b1oUXKFOVlB/view?usp=%22%3E9515e3825385e0ae003d9fc87f6b32a1
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 9515e3825385e0ae003d9fc87f6b32a1 ] : [ usp ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 56/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://drive.google.com/file/d/1Q5Tka6Bf6YmhtSeu076q0Ra59EBkgGJE/view?usp=XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 2b1d4d4cbb61a69d81908d66c116c8fb ] : [ usp ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://drive.google.com/file/d/1Q5Tka6Bf6YmhtSeu076q0Ra59EBkgGJE/view?usp=%22%3E2b1d4d4cbb61a69d81908d66c116c8fb
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+[Info] Reply looks like a 'false positive' -> [DISCARDING!]
+
+ [NOT FOUND] -> [ 2b1d4d4cbb61a69d81908d66c116c8fb ] : [ usp ]
+
+===========================================================================
+[*] Test: [ 57/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://bemft.trunojoyo.ac.id/2025/02/badan-eksekutif-mahasiswa-fakultas.html/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 1406b718f94b0a9d113eaa63a28a8fb6 ] : [ https://bemft.trunojoyo.ac.id/2025/02/badan-eksekutif-mahasiswa-fakultas.html/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://bemft.trunojoyo.ac.id/2025/02/badan-eksekutif-mahasiswa-fakultas.html/">1406b718f94b0a9d113eaa63a28a8fb6
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 1406b718f94b0a9d113eaa63a28a8fb6 ] : [ https://bemft.trunojoyo.ac.id/2025/02/badan-eksekutif-mahasiswa-fakultas.html/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 58/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://www.blogger.com/profile/13662322144973538328/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 6c3bba8958e25eddcbf44a4ce8adc36c ] : [ https://www.blogger.com/profile/13662322144973538328/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://www.blogger.com/profile/13662322144973538328/">6c3bba8958e25eddcbf44a4ce8adc36c
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 6c3bba8958e25eddcbf44a4ce8adc36c ] : [ https://www.blogger.com/profile/13662322144973538328/XSS ]
+
+=============================================
+
+[Error] 400 Bad Request: The request could not be understood by the server due to malformed syntax
+
+===========================================================================
+[*] Test: [ 59/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/status-akreditasi/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 7dba6f492d3ba4f3d912f9e6a89b847b ] : [ https://teknik.trunojoyo.ac.id/status-akreditasi/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/status-akreditasi/">7dba6f492d3ba4f3d912f9e6a89b847b
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 7dba6f492d3ba4f3d912f9e6a89b847b ] : [ https://teknik.trunojoyo.ac.id/status-akreditasi/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Test: [ 60/60 ] <-> 2025-04-29 15:17:24.458811
+===========================================================================
+
+[+] Target: 
+
+ [ https://teknik.trunojoyo.ac.id/tenaga-kependidikan/XSS ]
+
+---------------------------------------------
+
+[!] Hashing: 
+
+ [ 64823af31935eb33fcc694e754ca9b7b ] : [ https://teknik.trunojoyo.ac.id/tenaga-kependidikan/XSS ]
+
+---------------------------------------------
+
+[*] Trying: 
+
+https://teknik.trunojoyo.ac.id/tenaga-kependidikan/">64823af31935eb33fcc694e754ca9b7b
+
+---------------------------------------------
+
+[+] Vulnerable(s): 
+
+ [IE7.0|IE6.0|NS8.1-IE] [NS8.1-G|FF2.0] [O9.02]
+
+---------------------------------------------
+
+=============================================
+[*] Injection(s) Results:
+=============================================
+
+ [NOT FOUND] -> [ 64823af31935eb33fcc694e754ca9b7b ] : [ https://teknik.trunojoyo.ac.id/tenaga-kependidikan/XSS ]
+
+=============================================
+
+[Error] 404 Not Found: The server has not found anything matching the Request-URI
+
+===========================================================================
+[*] Final Results:
+===========================================================================
+
+- Injections: 60
+- Failed: 60
+- Successful: 0
+- Accur: 0.0 %
+
+===========================================================================
+

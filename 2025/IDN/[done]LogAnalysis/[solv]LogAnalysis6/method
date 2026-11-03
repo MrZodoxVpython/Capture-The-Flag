@@ -1,0 +1,9 @@
+┌──(benjamin㉿wickman)-[~/Downloads/ctfIDN/LogAnalysis/[solv]LogAnalysis6]
+└─$ grep "500" log1.txt
+198.51.100.23 - - [21/Apr/2024:08:19:45 +0700] "GET /ring.php?id=1 UNION SELECT password FROM users HTTP/1.1" 500 1234 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+198.51.100.45 - - [21/Apr/2024:08:23:42 +0700] "POST /upload.php HTTP/1.1" 500 934 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+198.51.100.23 - - [21/Apr/2024:08:34:50 +0700] "GET /search?q=%27%3B+DROP+TABLE+users%3B-- HTTP/1.1" 500 1234 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+198.51.100.45 - - [21/Apr/2024:08:36:38 +0700] "POST /upload.php HTTP/1.1" 500 940 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+198.51.100.45 - - [21/Apr/2024:08:40:12 +0700] "GET /index.php?id=105 UNION ALL SELECT username, password FROM users-- HTTP/1.1" 500 1543 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+192.168.10.15 - - [21/Apr/2024:08:48:19 +0700] "GET / HTTP/1.1" 200 3500 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+

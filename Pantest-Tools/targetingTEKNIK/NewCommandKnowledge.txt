@@ -1,0 +1,6 @@
+command | tee output = | adalah pipe berarti menyalurkan dan "tee" artinya mengeksekusi 2 proses, menyimpan dan menampilan output RECOMMENDED
+
+echo "something" >> file.txt  = untuk menulis line baru pada txt
+
+-o output = untuk menyimpan output jika tools memiliki konfigurasi -o
+

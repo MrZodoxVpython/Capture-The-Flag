@@ -1,0 +1,81 @@
+PATH,TYPE,VALUE,MTIME
+/,KEY,,2025-05-03 03:44:25
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07,KEY,,2025-05-03 03:44:25
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0,KEY,,2025-05-03 03:44:25
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/DeviceDesc,SZ,@disk.inf%2C%25disk_devdesc%25;Disk drive,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Capabilities,DWORD,0x00000010,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Address,DWORD,0x00000006,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/ContainerID,SZ,{11775948-7a76-52b3-9bc7-19cb3d487774},
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/HardwareID,MULTI_SZ,USBSTOR\DiskJetFlashTranscend_8GB___8.07|USBSTOR\DiskJetFlashTranscend_8GB___|USBSTOR\DiskJetFlash|USBSTOR\JetFlashTranscend_8GB___8|JetFlashTranscend_8GB___8|USBSTOR\GenDisk|GenDisk,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/CompatibleIDs,MULTI_SZ,USBSTOR\Disk|USBSTOR\RAW|GenDisk,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/ClassGUID,SZ,{4d36e967-e325-11ce-bfc1-08002be10318},
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Service,SZ,disk,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Driver,SZ,{4d36e967-e325-11ce-bfc1-08002be10318}\0001,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Mfg,SZ,@disk.inf%2C%25genmanufacturer%25;(Standard disk drives),
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/FriendlyName,SZ,JetFlash Transcend 8GB USB Device,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/ConfigFlags,DWORD,0x00000000,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Device Parameters,KEY,,2025-05-03 03:44:25
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Device Parameters/MediaChangeNotification,KEY,,2025-05-03 03:44:25
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Device Parameters/Partmgr,KEY,,2025-05-03 03:44:25
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Device Parameters/Partmgr/DiskId,SZ,{a4aaa1f8-27d0-11f0-a0ac-000c2979b63d},
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Device Parameters/Partmgr/PartitionTableCache,BINARY,%00%00%00%00%01%00%00%00%01%00%00%00%EFwG%AA%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%C0%D1%01%00%00%00%FF%FF%FF%FF%00%00%00%00%04%00%01%00%00%00%00%00%01%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Device Parameters/Partmgr/Attributes,DWORD,0x00000000,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Device Parameters/Partmgr/AttributesTableCache,BINARY,%A2%A0%D0%EB%E5%B93D%87%C0h%B6%B7&%99%C7%00%00%00%00%00%00%00%00,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties,KEY,,2025-05-03 03:44:54
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{3464f7a4-2444-40b1-980a-e0903cb6d912},KEY,,2025-05-03 03:44:54
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{3464f7a4-2444-40b1-980a-e0903cb6d912}/000A,KEY,,2025-05-03 03:44:54
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{3464f7a4-2444-40b1-980a-e0903cb6d912}/000A/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{3464f7a4-2444-40b1-980a-e0903cb6d912}/000A/,0xFFFF0007,%03%00%00%00,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{540b947e-8b40-45bc-a8a2-6a0b894cbda2},KEY,,2025-05-03 03:44:25
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{540b947e-8b40-45bc-a8a2-6a0b894cbda2}/0004,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{540b947e-8b40-45bc-a8a2-6a0b894cbda2}/0004/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{540b947e-8b40-45bc-a8a2-6a0b894cbda2}/0004/,0xFFFF0012,J%00e%00t%00F%00l%00a%00s%00h%00 %00T%00r%00a%00n%00s%00c%00e%00n%00d%00 %008%00G%00B%00 %00U%00S%00B%00 %00D%00e%00v%00i%00c%00e%00%00%00,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{540b947e-8b40-45bc-a8a2-6a0b894cbda2}/0007,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{540b947e-8b40-45bc-a8a2-6a0b894cbda2}/0007/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{540b947e-8b40-45bc-a8a2-6a0b894cbda2}/0007/,0xFFFF0012,d%00i%00s%00k%00.%00i%00n%00f%00:%00G%00e%00n%00D%00i%00s%00k%00%2C%00d%00i%00s%00k%00_%00i%00n%00s%00t%00a%00l%00l%00.%00N%00T%00%00%00,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{80497100-8c73-48b9-aad9-ce387e19c56e},KEY,,2025-05-03 03:44:25
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{80497100-8c73-48b9-aad9-ce387e19c56e}/0006,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{80497100-8c73-48b9-aad9-ce387e19c56e}/0006/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{80497100-8c73-48b9-aad9-ce387e19c56e}/0006/,0xFFFF0007,%01%00%00%00,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29},KEY,,2025-05-03 03:44:25
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/0003,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/0003/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/0003/,0xFFFF0012,d%00i%00s%00k%00.%00i%00n%00f%00:%006%00d%001%006%006%00e%00e%009%006%007%007%00c%007%002%005%00c%00:%00d%00i%00s%00k%00_%00i%00n%00s%00t%00a%00l%00l%00.%00N%00T%00:%001%000%00.%000%00.%001%009%000%004%001%00.%001%008%006%005%00:%00G%00e%00n%00D%00i%00s%00k%00%00%00,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/000A,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/000A/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/000A/,0xFFFF0012,U%00S%00B%00\%00V%00I%00D%00_%008%005%006%004%00&%00P%00I%00D%00_%001%000%000%000%00\%00X%00R%00V%00Z%00Q%00B%00F%00R%00%00%00,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/0064,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/0064/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/0064/,0xFFFF0010,%B8%E5%E6%A9%DD%BB%DB%01,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/0065,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/0065/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/0065/,0xFFFF0010,%B8%E5%E6%A9%DD%BB%DB%01,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/0066,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/0066/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{83da6326-97a6-4088-9453-a1923f573b29}/0066/,0xFFFF0010,%EB%7F%E4%A9%DD%BB%DB%01,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6},KEY,,2025-05-03 03:44:25
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0002,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0002/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0002/,0xFFFF0010,%00%80%8C%A3%C5%94%C6%01,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0003,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0003/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0003/,0xFFFF0012,1%000%00.%000%00.%001%009%000%004%001%00.%001%008%006%005%00%00%00,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0004,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0004/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0004/,0xFFFF0012,D%00i%00s%00k%00 %00d%00r%00i%00v%00e%00%00%00,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0005,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0005/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0005/,0xFFFF0012,d%00i%00s%00k%00.%00i%00n%00f%00%00%00,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0006,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0006/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0006/,0xFFFF0012,d%00i%00s%00k%00_%00i%00n%00s%00t%00a%00l%00l%00.%00N%00T%00%00%00,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0008,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0008/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0008/,0xFFFF0012,G%00e%00n%00D%00i%00s%00k%00%00%00,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0009,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0009/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/0009/,0xFFFF0012,M%00i%00c%00r%00o%00s%00o%00f%00t%00%00%00,
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/000E,KEY,,2025-05-03 03:44:25
+WARN: While quoting value for '/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/000E/', warning returned: Data could not be interpreted, quoting raw buffer.
+/Disk&Ven_JetFlash&Prod_Transcend_8GB&Rev_8.07/XRVZQBFR&0/Properties/{a8b865dd-2e3d-4094-ad97-e593a70c75d6}/000E/,0xFFFF0007,%06%00%FF%00,
+

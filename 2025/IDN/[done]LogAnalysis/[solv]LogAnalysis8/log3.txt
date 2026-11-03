@@ -1,0 +1,75 @@
+HTTP/2 200 
+date: Wed, 07 May 2025 07:45:53 GMT
+content-type: text/plain; charset=utf-8
+content-length: 7995
+server: cloudflare
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-disposition: attachment; filename=log3.txt
+last-modified: Mon, 05 May 2025 08:16:25 GMT
+cache-control: no-cache
+etag: "1746432985.5032597-7995-3406958699"
+cross-origin-opener-policy: same-origin-allow-popups
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=B9kRNiq5CtUJq685n35VAo1rzlsgQelnXKI1R%2BI8pRe1SH5f54kwRgysclHIBDkwXOzrdNKg3i8EObcy6yBD2FER1ZWA0uXuEz4Ozz6qSeOLQPZTkpmPjsYT%2FIWhTCUSrDgReQ%3D%3D"}]}
+set-cookie: session=29eb304b-d7ae-4499-b33d-3e8e8b11868a.4sol9ye8CV5g-uf7l2UDwNZlzSU; HttpOnly; SameSite=Lax; Path=/ctf
+cf-ray: 93bf19b4e83c9b8a-SIN
+alt-svc: h3=":443"; ma=86400
+
+Apr 22 12:01:23 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db:00:50:56:c0:00:01:08:00 SRC=198.51.100.12 DST=192.168.1.10 LEN=60 TOS=0x00 PREC=0x00 TTL=55 ID=54321 DF PROTO=TCP SPT=443 DPT=1723 WINDOW=29200 RES=0x00 SYN URGP=0 
+Apr 22 12:01:25 server1 sshd[2345]: Failed password for invalid user admin from 203.0.113.45 port 60222 ssh2
+Apr 22 12:01:27 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db:00:50:56:c0:00:01:08:00 SRC=203.0.113.45 DST=192.168.1.10 LEN=52 TOS=0x00 PREC=0x00 TTL=49 ID=32154 PROTO=TCP SPT=60222 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Apr 22 12:01:30 server1 sshd[2345]: Failed password for invalid user root from 203.0.113.45 port 60223 ssh2
+Apr 22 12:01:32 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db:00:50:56:c0:00:01:08:00 SRC=203.0.113.45 DST=192.168.1.10 LEN=52 TOS=0x00 PREC=0x00 TTL=49 ID=32155 PROTO=TCP SPT=60223 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Apr 22 12:01:35 server1 sshd[2345]: Failed password for invalid user test from 203.0.113.45 port 60224 ssh2
+Apr 22 12:01:38 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db:00:50:56:c0:00:01:08:00 SRC=198.51.100.99 DST=192.168.1.10 LEN=60 TOS=0x00 PREC=0x00 TTL=54 ID=54322 DF PROTO=TCP SPT=80 DPT=443 WINDOW=29200 RES=0x00 SYN URGP=0 
+Apr 22 12:01:40 server1 sshd[2347]: Accepted password for user1 from 198.51.100.23 port 51432 ssh2
+Apr 22 12:01:42 server1 sshd[2347]: pam_unix(sshd:session): session opened for user user1 by (uid=0)
+Apr 22 12:02:01 server1 sudo:    user1 : TTY=pts/1 ; PWD=/home/user1 ; USER=root ; COMMAND=/bin/cat /etc/passwd
+Apr 22 12:02:05 server1 sudo: pam_unix(sudo:session): session opened for user root by user1(uid=0)
+Apr 22 12:02:07 server1 sudo: pam_unix(sudo:session): session closed for user root
+Apr 22 12:02:10 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db:00:50:56:c0:00:01:08:00 SRC=192.0.2.33 DST=192.168.1.10 LEN=60 TOS=0x00 PREC=0x00 TTL=53 ID=6754 DF PROTO=TCP SPT=51510 DPT=3389 WINDOW=65535 RES=0x00 SYN URGP=0 
+Apr 22 12:02:12 server1 sshd[2350]: Failed password for invalid user guest from 192.0.2.33 port 60225 ssh2
+Apr 22 12:02:14 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db:00:50:56:c0:00:01:08:00 SRC=66.249.65.102 DST=192.168.1.10 LEN=60 TOS=0x00 PREC=0x00 TTL=56 ID=23456 DF PROTO=TCP SPT=443 DPT=8080 WINDOW=29200 RES=0x00 SYN URGP=0 
+Apr 22 12:02:20 server1 systemd[1]: Starting Daily Cleanup of Temporary Directories...
+Apr 22 12:02:25 server1 systemd[1]: Started Daily Cleanup of Temporary Directories.
+Apr 22 12:03:05 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db:00:50:56:c0:00:01:08:00 SRC=192.0.2.50 DST=192.168.1.10 LEN=52 TOS=0x00 PREC=0x00 TTL=64 ID=4402 PROTO=TCP SPT=54321 DPT=22 WINDOW=8192 RES=0x00 SYN URGP=0 
+Apr 22 12:03:08 server1 sshd[2360]: Failed password for root from 192.0.2.50 port 60226 ssh2
+Apr 22 12:03:10 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db:00:50:56:c0:00:01:08:00 SRC=192.0.2.50 DST=192.168.1.10 LEN=52 TOS=0x00 PREC=0x00 TTL=64 ID=4403 PROTO=TCP SPT=54322 DPT=22 WINDOW=8192 RES=0x00 SYN URGP=0 
+Apr 22 12:03:15 server1 sshd[2360]: Failed password for root from 192.0.2.50 port 60227 ssh2
+Apr 22 12:03:18 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db:00:50:56:c0:00:01:08:00 SRC=192.0.2.51 DST=192.168.1.10 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=4404 DF PROTO=TCP SPT=56823 DPT=22 WINDOW=8192 RES=0x00 SYN URGP=0 
+Apr 22 12:03:20 server1 sshd[2365]: Accepted password for admin from 192.0.2.51 port 60228 ssh2
+Apr 22 12:03:23 server1 sshd[2365]: pam_unix(sshd:session): session opened for user admin by (uid=0)
+Apr 22 12:03:45 server1 sudo:    admin : TTY=pts/2 ; PWD=/root ; USER=root ; COMMAND=/usr/bin/vi /etc/ssh/sshd_config
+Apr 22 12:04:01 server1 sudo: pam_unix(sudo:session): session opened for user root by admin(uid=0)
+Apr 22 12:04:15 server1 sudo: pam_unix(sudo:session): session closed for user root
+Apr 22 12:04:25 server1 systemd[1]: Starting Cleanup of Temporary Files...
+Apr 22 12:04:30 server1 systemd[1]: Started Cleanup of Temporary Files.
+Apr 22 12:15:32 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db:00:50:56:c0:00:01:08:00 SRC=198.51.100.77 DST=192.168.1.10 LEN=64 TOS=0x00 PREC=0x00 TTL=52 ID=48753 DF PROTO=UDP SPT=123 DPT=123 LEN=44 
+Apr 22 12:15:35 server1 ntpd[1476]: Listen normally on 192.168.1.10 UDP 123
+Apr 22 12:15:37 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db:00:50:56:c0:00:01:08:00 SRC=203.0.113.100 DST=192.168.1.10 LEN=60 TOS=0x00 PREC=0x00 TTL=54 ID=99937 DF PROTO=TCP SPT=80 DPT=25 WINDOW=16384 RES=0x00 ACK URGP=0 
+Apr 22 12:15:40 server1 postfix/smtpd[2570]: connect from unknown[203.0.113.100]
+Apr 22 12:15:45 server1 postfix/smtpd[2570]: warning: unknown[203.0.113.100]: SASL LOGIN authentication failed: authentication failure
+Apr 22 12:15:50 server1 postfix/smtpd[2570]: disconnect from unknown[203.0.113.100] quit=1 commands=1/2
+Apr 22 12:30:45 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db SRC=198.51.100.122 DST=192.168.1.10 LEN=60 TOS=0x00 PREC=0x00 TTL=50 ID=25423 DF PROTO=TCP SPT=443 DPT=3389 WINDOW=65535 RES=0x00 SYN URGP=0 
+Apr 22 12:30:47 server1 xrdp-sesman[3056]: sesman connect ok
+Apr 22 12:30:50 server1 xrdp-sesman[3056]: session started for user admin on display 10.0
+Apr 22 12:31:01 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db SRC=203.0.113.85 DST=192.168.1.10 LEN=60 TOS=0x00 PREC=0x00 TTL=45 ID=33451 DF PROTO=TCP SPT=51554 DPT=22 WINDOW=1024 RES=0x00 SYN URGP=0
+Apr 22 12:31:05 server1 sshd[3010]: Failed password for invalid user backup from 203.0.113.85 port 60235 ssh2
+Apr 22 12:31:07 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db SRC=203.0.113.85 DST=192.168.1.10 LEN=52 TOS=0x00 PREC=0x00 TTL=45 ID=33452 PROTO=TCP SPT=60235 DPT=22 WINDOW=8192 RES=0x00 SYN URGP=0 
+Apr 22 12:31:10 server1 sshd[3010]: Failed password for invalid user backup from 203.0.113.85 port 60236 ssh2
+Apr 22 12:31:12 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db SRC=198.51.100.10 DST=192.168.1.10 LEN=40 TOS=0x00 PREC=0x00 TTL=251 ID=54321 PROTO=ICMP TYPE=8 CODE=0 ID=12345 SEQ=1 
+Apr 22 12:31:20 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db SRC=198.51.100.12 DST=192.168.1.10 LEN=44 TOS=0x00 PREC=0x00 TTL=250 ID=54322 PROTO=ICMP TYPE=8 CODE=0 ID=12346 SEQ=1 
+Apr 22 12:31:40 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db SRC=198.51.100.15 DST=192.168.1.10 LEN=60 TOS=0x00 PREC=0x00 TTL=48 ID=65432 DF PROTO=TCP SPT=80 DPT=8080 WINDOW=2048 RES=0x00 SYN URGP=0
+Apr 22 12:31:45 server1 apache2[2342]: AH00128: File does not exist: /var/www/html/.git/config
+Apr 22 12:31:50 server1 apache2[2342]: AH00128: File does not exist: /var/www/html/.env
+Apr 22 12:32:01 server1 sudo:     admin : TTY=pts/3 ; PWD=/root ; USER=root ; COMMAND=/usr/bin/tail -100 /var/log/auth.log
+Apr 22 12:32:05 server1 sudo: pam_unix(sudo:session): session opened for user root by admin(uid=0)
+Apr 22 12:32:10 server1 sudo: pam_unix(sudo:session): session closed for user root
+Apr 22 12:32:20 server1 systemd[1]: Started Daily apt download activities.
+Apr 22 12:32:30 server1 systemd[1]: Finished Daily apt download activities.
+Apr 22 12:35:40 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db SRC=192.0.2.75 DST=192.168.1.10 LEN=52 TOS=0x00 PREC=0x00 TTL=60 ID=22453 PROTO=TCP SPT=57123 DPT=22 WINDOW=8192 RES=0x00 SYN URGP=0 
+Apr 22 12:35:45 server1 sshd[3100]: Accepted password for user2 from 192.0.2.75 port 60240 ssh2
+Apr 22 12:35:50 server1 sshd[3100]: pam_unix(sshd:session): session opened for user user2 by (uid=0)
+Apr 22 12:36:00 server1 systemd[1]: Starting User Manager for UID 1002...
+Apr 22 12:36:05 server1 systemd[1]: Started User Manager for UID 1002.
+Apr 22 12:40:12 server1 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:68:22:db SRC=198.51.100.23 DST=192.168.1.10 LEN=60 TOS=0x00 PREC=0x00 TTL=56 ID=77234 DF PROTO=TCP SPT=443 DPT=8443 WINDOW=16400 RES=0x00 SYN URGP=0 

@@ -1,0 +1,13 @@
+HTTP/1.1 404 Not Found
+Date: Tue, 29 Apr 2025 19:37:13 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Set-Cookie: lp_session_guest=g-68112a69b8f29; expires=Wed, 30-Apr-2025 19:37:13 GMT; Max-Age=86400; path=/; secure; HttpOnly
+Expires: Wed, 11 Jan 1984 05:00:00 GMT
+Cache-Control: no-cache, must-revalidate, max-age=0, no-store, private
+Link: <https://teknik.trunojoyo.ac.id/wp-json/>; rel="https://api.w.org/"
+X-TEC-API-VERSION: v1
+X-TEC-API-ROOT: https://teknik.trunojoyo.ac.id/wp-json/tribe/events/v1/
+X-TEC-API-ORIGIN: https://teknik.trunojoyo.ac.id
+Content-Type: text/html; charset=UTF-8
+
+curl -I https://teknik.trunojoyo.ac.id/page.php?query=test%0d%0aInjected-Header:Injected

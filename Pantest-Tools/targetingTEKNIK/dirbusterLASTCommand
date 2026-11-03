@@ -1,0 +1,1 @@
+java -jar /home/benjamin/Downloads/Pentest/DirBuster-1.0-RC1/DirBuster-1.0-RC1.jar -u https://teknik.trunojoyo.ac.id -l /home/benjamin/Downloads/Pentest/SecLists/Discovery/Web-Content/directory-list-2.3-big.txt  -e -r -t 50

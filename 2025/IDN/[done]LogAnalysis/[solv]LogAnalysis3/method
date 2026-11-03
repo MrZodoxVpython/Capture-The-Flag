@@ -1,0 +1,16 @@
+The clue is file ip that uplouded into system and u just have to search about method POST and than try the flag
+ using what they uplouaded or ip or path file.
+
+analisis log acces.log ini, file ip yang dimasukan pada system ? ini yang type nya POST E 6.0; Windows NT 5.1)"
+192.168.18.6 - - \[27/Apr/2025:12:55:29 +0000] "GET /checking HTTP/1.1" 404 436 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+192.168.18.6 - - \[27/Apr/2025:12:55:29 +0000] "GET /checkout HTTP/1.1" 404 436 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+192.168.18.6 - - \[27/Apr/2025:12:55:29 +0000] "GET /checkout\_iclear HTTP/1.1" 404 436 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+192.168.18.6 - - \[27/Apr/2025:12:55:31 +0000] "POST /upload/malware.py HTTP/1.1" 200 4313 "-" "curl/8.12.1"
+192.168.18.6 - - \[27/Apr/2025:12:55:33 +0000] "GET /randomfile1 HTTP/1.1" 404 436 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+192.168.18.6 - - \[27/Apr/2025:12:55:33 +0000] "GET /frand2 HTTP/1.1" 404 436 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+192.168.18.6 - - \[27/Apr/2025:12:55:33 +0000] "GET /.bash\_history HTTP/1.1" 404 436 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+192.168.18.6 - - \[27/Apr/2025:12:55:33 +0000] "GET /.bashrc HTTP/1.1" 404 436 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+192.168.18.6 - - \[27/Apr/2025:12:55:33 +0000] "GET /.cache HTTP/1.1" 404 436 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+192.168.18.6 - - \[27/Apr/2025:12:55:33 +0000] "GET /.config HTTP/1.1" 404 436 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+192.168.18.6 - - \[27/Apr/2025:12:55:33 +0000] "GET /.cvs HTTP/1.1" 404 436 "-" "Mozilla/4.0 (compa
+

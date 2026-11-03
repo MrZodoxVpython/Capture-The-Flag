@@ -1,0 +1,5 @@
+Setiap extension di browser memiliki ID unik (biasanya berupa string 32 karakter acak, contoh: aapbdbdomjkkjkaonfhkkikfgjllcleb) yang:
+
+    Digunakan sebagai nama folder di direktori ekstensi
+
+    Mewakili extension di URL seperti chrome://extensions/ atau moz-extension://

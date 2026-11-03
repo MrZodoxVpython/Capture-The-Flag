@@ -1,0 +1,8 @@
+🔑 Credential disimpan di mana?
+
+Credential yang dimaksud dalam konteks CTF atau Windows Forensics umumnya merujuk pada:
+Tipe Credential	Lokasi
+NTLM/LM Hash	C:\Windows\System32\config\SAM (terenkripsi)
+Decryption Key	C:\Windows\System32\config\SYSTEM
+DPAPI Secrets	C:\Users\%USERNAME%\AppData\... dan di-decrypt pakai info dari SYSTEM/SAM
+Cached logon	%SystemRoot%\System32\config\SECURITY

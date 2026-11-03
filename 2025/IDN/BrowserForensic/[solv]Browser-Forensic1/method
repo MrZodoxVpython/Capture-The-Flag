@@ -1,0 +1,18 @@
+sqlite3 History                                                                              
+SQLite version 3.46.1 2024-08-13 09:16:08
+Enter .help for usage hints.
+sqlite> .tables
+cluster_keywords          downloads                 segment_usage           
+cluster_visit_duplicates  downloads_slices          segments                
+clusters                  downloads_url_chains      urls                    
+clusters_and_visits       history_sync_metadata     visit_source            
+content_annotations       keyword_search_terms      visited_links           
+context_annotations       meta                      visits                  
+sqlite> SELECT term FROM keyword_search_terms;
+bagaimana mencari pasangan
+extension vpn
+lolbas
+mimikatz github
+netflix
+vpn browswer
+sqlite>

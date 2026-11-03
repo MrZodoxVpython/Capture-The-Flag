@@ -1,0 +1,6 @@
+unsafeDeserialize()
+Uncaught SyntaxError: JSON.parse: unexpected character at line 1 column 1 of the JSON data
+    unsafeDeserialize https://ctf.solusiber.com/web_101/lab8/:94
+    <anonymous> debugger eval code:1
+debugger eval code:94:1341
+FLAG='4e9THmJfgagHkvXRC2T99EoKiSvisvU8PqSyvB3Fz3hnbKxJCNNeEYk', Using DevTools and write this command on the Console and like what you ye the unsafe variable cannot show the flag because its json parse but if you read the js code website in the view-source u will see that there have a variable of FLAG and contain with a encode string u can decode that string using cyberchef and use thai otomatic ai tools te detect the original text string that means is the original flag

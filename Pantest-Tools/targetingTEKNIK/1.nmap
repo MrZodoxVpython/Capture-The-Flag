@@ -1,0 +1,52 @@
+nmap -p- -sS -sV -O -T4 -v teknik.trunojoyo.ac.id 
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-04-29 14:28 EDT
+NSE: Loaded 47 scripts for scanning.
+Initiating Ping Scan at 14:28
+Scanning teknik.trunojoyo.ac.id (103.82.164.17) [4 ports]
+Completed Ping Scan at 14:28, 0.04s elapsed (1 total hosts)
+Initiating Parallel DNS resolution of 1 host. at 14:28
+Completed Parallel DNS resolution of 1 host. at 14:28, 4.41s elapsed
+Initiating SYN Stealth Scan at 14:28
+Scanning teknik.trunojoyo.ac.id (103.82.164.17) [65535 ports]
+Discovered open port 80/tcp on 103.82.164.17
+Discovered open port 443/tcp on 103.82.164.17
+Discovered open port 21/tcp on 103.82.164.17
+Discovered open port 554/tcp on 103.82.164.17
+Discovered open port 1723/tcp on 103.82.164.17
+SYN Stealth Scan Timing: About 14.20% done; ETC: 14:31 (0:03:07 remaining)
+SYN Stealth Scan Timing: About 34.92% done; ETC: 14:31 (0:01:54 remaining)
+Discovered open port 8008/tcp on 103.82.164.17
+SYN Stealth Scan Timing: About 67.75% done; ETC: 14:30 (0:00:43 remaining)
+Completed SYN Stealth Scan at 14:30, 123.22s elapsed (65535 total ports)
+Initiating Service scan at 14:30
+Scanning 6 services on teknik.trunojoyo.ac.id (103.82.164.17)
+Service scan Timing: About 50.00% done; ETC: 14:34 (0:02:06 remaining)
+Service scan Timing: About 83.33% done; ETC: 14:33 (0:00:32 remaining)
+Completed Service scan at 14:32, 161.84s elapsed (6 services on 1 host)
+Initiating OS detection (try #1) against teknik.trunojoyo.ac.id (103.82.164.17)
+Retrying OS detection (try #2) against teknik.trunojoyo.ac.id (103.82.164.17)
+NSE: Script scanning 103.82.164.17.
+Initiating NSE at 14:33
+Completed NSE at 14:33, 21.47s elapsed
+Initiating NSE at 14:33
+Completed NSE at 14:33, 1.13s elapsed
+Nmap scan report for teknik.trunojoyo.ac.id (103.82.164.17)
+Host is up (0.032s latency).
+Not shown: 65528 filtered tcp ports (no-response)
+PORT     STATE  SERVICE  VERSION
+21/tcp   open   ftp?
+80/tcp   open   http     Apache httpd 2.4.52 ((Ubuntu))
+113/tcp  closed ident
+443/tcp  open   ssl/http Apache httpd 2.4.52
+554/tcp  open   rtsp?
+1723/tcp open   pptp?
+8008/tcp open   http?
+OS fingerprint not ideal because: Didn't receive UDP response. Please try again with -sSU
+No OS matches for host
+Uptime guess: 25.404 days (since Fri Apr  4 04:52:02 2025)
+TCP Sequence Prediction: Difficulty=259 (Good luckIP ID Sequence Generation: Busy server or unknown class
+
+Read data files from: /usr/share/nmap
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 317.99 seconds
+           Raw packets sent: 131234 (5.779MB) | Rcvd: 118 (5.698KB)

@@ -1,0 +1,27 @@
+PATH,TYPE,VALUE,MTIME
+/,KEY,,2025-05-03 03:51:40
+/CPC,KEY,,2025-05-03 03:29:07
+/CPC/Volume,KEY,,2025-05-03 03:44:25
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963},KEY,,2025-05-03 03:50:27
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963}/shell,KEY,,2025-05-03 03:50:27
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963}/shell/,SZ,AutoRun,
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963}/shell/Autoplay,KEY,,2025-05-03 03:50:27
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963}/shell/Autoplay/MUIVerb,SZ,@shell32.dll%2C-8507,
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963}/shell/Autoplay/DropTarget,KEY,,2025-05-03 03:50:27
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963}/shell/Autoplay/DropTarget/CLSID,SZ,{F26A669A-BCBB-4E37-ABF9-7325DA15F931},
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963}/shell/AutoRun,KEY,,2025-05-03 03:50:27
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963}/shell/AutoRun/,SZ,Install or run program from your media,
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963}/shell/AutoRun/SetWorkingDirectoryFromTarget,SZ,,
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963}/shell/AutoRun/command,KEY,,2025-05-03 03:50:27
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963}/shell/AutoRun/command/,SZ,%22D:\setup64.exe%22 ,
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963}/_Autorun,KEY,,2025-05-03 03:50:27
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963}/_Autorun/DefaultIcon,KEY,,2025-05-03 03:50:27
+/{5538ba3c-27ce-11f0-a0a9-806e6f6e6963}/_Autorun/DefaultIcon/,SZ,%22D:\autorun.ico%22 ,
+/{a4aaa1f9-27d0-11f0-a0ac-000c2979b63d},KEY,,2025-05-03 03:44:25
+/{a4aaa1f9-27d0-11f0-a0ac-000c2979b63d}/shell,KEY,,2025-05-03 03:44:25
+/{a4aaa1f9-27d0-11f0-a0ac-000c2979b63d}/shell/,SZ,None,
+/{a4aaa1f9-27d0-11f0-a0ac-000c2979b63d}/shell/Autoplay,KEY,,2025-05-03 03:44:25
+/{a4aaa1f9-27d0-11f0-a0ac-000c2979b63d}/shell/Autoplay/MUIVerb,SZ,@shell32.dll%2C-8507,
+/{a4aaa1f9-27d0-11f0-a0ac-000c2979b63d}/shell/Autoplay/DropTarget,KEY,,2025-05-03 03:44:25
+/{a4aaa1f9-27d0-11f0-a0ac-000c2979b63d}/shell/Autoplay/DropTarget/CLSID,SZ,{F26A669A-BCBB-4E37-ABF9-7325DA15F931},
+/{c8bfd41b-0065-498a-9f62-5c47eb49640c},KEY,,2025-05-03 03:51:40

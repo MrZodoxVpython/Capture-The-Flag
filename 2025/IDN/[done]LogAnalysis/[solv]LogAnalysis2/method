@@ -1,0 +1,5 @@
+┌──(benjamin㉿wickman)-[~/Downloads/ctfIDN/LogAnalysis/[solv]LogAnalysis2]
+└─$ strings incident_respone_2.pcapng | grep IDN_CTF
+    <div style="display: none;">IDN_CTF{M4l2Wre_S3ReM}</div>
+    <div style="display: none;">IDN_CTF{M4l2Wre_S3ReM}</div>
+

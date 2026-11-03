@@ -1,0 +1,48 @@
+using 
+┌──(benjamin㉿wickman)-[~/Downloads/ctfIDN/Cryptography/Jadiginilagi]
+└─$ steghide extract -sf jhlzhy.jpg                                 
+
+Enter passphrase: (name of files)
+
+┌──(benjamin㉿wickman)-[~/Downloads/ctfIDN/Cryptography/Jadiginilagi]
+└─$ steghide extract -sf jhlzhy.jpg                                 
+Enter passphrase: 
+the file "flag.txt" does already exist. overwrite ? (y/n) 
+
+┌──(benjamin㉿wickman)-[~/Downloads/ctfIDN/Cryptography/Jadiginilagi]
+└─$ cat flag.txt 
+PKU_JAM{ZalNhU0_Jv0sly} 
+
+this flag need to decode again using https://www.dcode.fr/caesar-cipher and than click "DECRYPT(BRUTEFORCE)"
+u will see this bruteforce
+
+to least probable.
+↑↓	↑↓
+🠞7 (🠜19)	IDN_CTF{SteGaN0_Co0ler} 
+🠞9 (🠜17)	GBL_ARD{QrcEyL0_Am0jcp} 
+🠞22 (🠜4)	TOY_NEQ{DepRlY0_Nz0wpc} 
+🠞18 (🠜8)	XSC_RIU{HitVpC0_Rd0atg} 
+🠞6 (🠜20)	JEO_DUG{TufHbO0_Dp0mfs} 
+🠞20 (🠜6)	VQA_PGS{FgrTnA0_Pb0yre} 
+🠞2 (🠜24)	NIS_HYK{XyjLfS0_Ht0qjw} 
+🠞24 (🠜2)	RMW_LCO{BcnPjW0_Lx0una} 
+🠞8 (🠜18)	HCM_BSE{RsdFzM0_Bn0kdq} 
+🠞21 (🠜5)	UPZ_OFR{EfqSmZ0_Oa0xqd} 
+🠞15 (🠜11)	AVF_ULX{KlwYsF0_Ug0dwj} 
+🠞17 (🠜9)	YTD_SJV{IjuWqD0_Se0buh} 
+🠞13 (🠜13)	CXH_WNZ{MnyAuH0_Wi0fyl} 
+🠞3 (🠜23)	MHR_GXJ{WxiKeR0_Gs0piv} 
+🠞11 (🠜15)	EZJ_YPB{OpaCwJ0_Yk0han} 
+🠞16 (🠜10)	ZUE_TKW{JkvXrE0_Tf0cvi} 
+🠞1 (🠜25)	OJT_IZL{YzkMgT0_Iu0rkx} 
+🠞12 (🠜14)	DYI_XOA{NozBvI0_Xj0gzm} 
+🠞5 (🠜21)	KFP_EVH{UvgIcP0_Eq0ngt} 
+🠞19 (🠜7)	WRB_QHT{GhsUoB0_Qc0zsf} 
+🠞4 (🠜22)	LGQ_FWI{VwhJdQ0_Fr0ohu} 
+🠞23 (🠜3)	SNX_MDP{CdoQkX0_My0vob} 
+🠞25 (🠜1)	QLV_KBN{AbmOiV0_Kw0tmz} 
+🠞10 (🠜16)	FAK_ZQC{PqbDxK0_Zl0ibo} 
+🠞14 (🠜12)	BWG_VMY{LmxZtG0_Vh0exk} 
+# #25
+
+the IDN_CTF is the final flag.

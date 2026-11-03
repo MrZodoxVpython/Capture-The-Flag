@@ -1,0 +1,12 @@
+| Kerentanan               | Dampak Utama                          | Contoh Input / Eksploit  | Tool Deteksi Umum         |
+|--------------------------|----------------------------------------|---------------------------|----------------------------|
+| SQL Injection (SQLi)     | Dump database, bypass login, RCE      | `?id=1' OR '1'='1`        | sqlmap                     |
+| Broken Authentication    | Akun dibajak, session hijack          | Brute-force login         | Hydra, Burp Suite          |
+| IDOR                     | Akses data milik user lain            | `?file=invoice123.pdf`    | Manual, Burp Repeater      |
+| LFI / RFI / Traversal    | Baca file server, RCE via remote file | `?page=../../etc/passwd`  | ffuf, dirbuster, wfuzz     |
+| Command Injection        | Eksekusi perintah OS di server        | `; ls /` atau `& whoami`  | Commix, Burp Intruder      |
+| SSRF                     | Akses internal server via proxy       | `?url=http://localhost`   | curl, Burp, SSRFmap        |
+| CSRF                     | Aksi ilegal via session user aktif    | Auto-submit hidden form   | Manual, Burp CSRF PoC Gen  |
+| Security Misconfiguration| Debug info atau direktori terbuka     | `/phpinfo.php`, `/admin`  | Nikto, Gobuster            |
+| Sensitive Data Exposure  | Bocor token, API key, file backup     | `.env`, `.git`, `.bak`    | Google Dork, dirsearch     |
+| Open Redirect            | Phishing redirect ke situs palsu      | `?next=evil.com`          | Manual, Burp, OpenRedir    |

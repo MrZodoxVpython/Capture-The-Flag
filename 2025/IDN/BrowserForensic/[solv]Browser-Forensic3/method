@@ -1,0 +1,14 @@
+sqlite> SELECT url, title FROM urls 
+WHERE url LIKE '%netflix%' 
+   OR url LIKE '%youtube%' 
+   OR url LIKE '%vidio%' 
+   OR url LIKE '%disney%' 
+   OR url LIKE '%hotstar%' 
+   OR url LIKE '%primevideo%' 
+   OR url LIKE '%twitch%' 
+   OR url LIKE '%stream%' 
+ORDER BY last_visit_time DESC;
+https://www.netflix.com/|Netflix Indonesia - Watch TV Shows Online, Watch Movies Online
+https://www.netflix.com/id-en/|Netflix Indonesia - Watch TV Shows Online, Watch Movies Online
+https://www.google.com/search?gs_ssp=eJzj4tTP1TcwNC9Ki1dgNGB0YPBiz0stScvJrAAASpUGiw&q=netflix&oq=netflix&gs_lcrp=EgZjaHJvbWUqGAgAEC4YQxiDARjHARixAxjRAxiABBiKBTIYCAAQLhhDGIMBGMcBGLEDGNEDGIAEGIoFMg0IARAAGJECGIAEGIoFMhAIAhAAGJECGLEDGIAEGIoFMgwIAxAAGEMYgAQYigUyEggEEAAYQxiDARixAxiABBiKBTIPCAUQABhDGLEDGIAEGIoFMg8IBhAAGEMYsQMYgAQYigUyDAgHEAAYQxiABBiKBTIMCAgQABhDGIAEGIoF0gEIMTA4NmowajeoAgCwAgA&sourceid=chrome&ie=UTF-8|netflix - Google Search
+sqlite>

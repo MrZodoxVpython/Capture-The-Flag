@@ -1,0 +1,2 @@
+strings material.png | grep -i idn 
+IDN_CTF{W0W_wh4T_K03NC1D3CE}7?

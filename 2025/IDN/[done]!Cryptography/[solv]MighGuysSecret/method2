@@ -1,0 +1,13 @@
+[200~kenapa terikat dengan ctf ?
+ChatGPT said:
+
+Giovan Battista Bellaso sering dikaitkan dengan CTF (Capture The Flag) — terutama dalam konteks cybersecurity CTFs — karena ia adalah tokoh penting dalam sejarah kriptografi, dan tantangan CTF sering melibatkan teknik enkripsi dan dekripsi yang berasal dari metode klasik seperti yang dia kembangkan.
+Hubungan Bellaso dengan CTF:
+
+    Cipher Vigenère (yang berdasarkan karya Bellaso):
+
+        Meskipun dinamai Blaise de Vigenère, cipher tersebut sebenarnya pertama kali diperkenalkan oleh Bellaso.
+
+        Cipher ini termasuk dalam kategori polyalphabetic cipher, yang sering digunakan dalam cryptography challenges pada CTF.
+
+        Tantangan CTF klasik bisa meminta peserta untuk mengenali, memecahkan, atau bahkan menyalahgunakan kelemahan dari cipher ini.~

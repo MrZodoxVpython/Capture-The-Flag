@@ -1,0 +1,7 @@
+SELECT url FROM urls WHERE url LIKE '%persistence%' 
+                       OR url LIKE '%privilege%' 
+                       OR url LIKE '%escalation%' 
+                       OR url LIKE '%dll%' 
+                       OR url LIKE '%mimikatz%' 
+                       OR url LIKE '%lolbas%' 
+                       OR url LIKE '%github%';

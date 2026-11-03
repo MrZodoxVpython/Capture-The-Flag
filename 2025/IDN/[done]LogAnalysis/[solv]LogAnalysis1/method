@@ -1,0 +1,5 @@
+┌──(benjamin㉿wickman)-[~/Downloads/ctfIDN]
+└─$ strings incident_respone_.pcapng | grep IDN_CTF
+                <p>IDN_CTF{Re30N3C}</p>
+                <p>IDN_CTF{Re30N3C}</p>
+                                      

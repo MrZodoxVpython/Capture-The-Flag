@@ -1,0 +1,2 @@
+using wireshark 'file' and then filter to tcp.port == 21 to search RETR STOR LIST file dir and in 
+info u will see that someone store malware this is line of the clue

@@ -1,0 +1,20 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-04-26 06:51 EDT
+Stats: 0:00:33 elapsed; 0 hosts completed (1 up), 1 undergoing Service Scan
+Service scan Timing: About 33.33% done; ETC: 06:52 (0:00:46 remaining)
+Stats: 0:00:36 elapsed; 0 hosts completed (1 up), 1 undergoing Service Scan
+Service scan Timing: About 33.33% done; ETC: 06:52 (0:00:52 remaining)
+Nmap scan report for teknik.trunojoyo.ac.id (103.82.164.17)
+Host is up (0.015s latency).
+Not shown: 993 filtered tcp ports (no-response)
+PORT     STATE  SERVICE  VERSION
+21/tcp   open   ftp?
+80/tcp   open   http     Apache httpd 2.4.52 ((Ubuntu))
+113/tcp  closed ident
+443/tcp  open   ssl/http Apache httpd 2.4.52
+554/tcp  open   rtsp?
+1723/tcp open   pptp?
+8008/tcp open   http?
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 188.97 seconds
+
