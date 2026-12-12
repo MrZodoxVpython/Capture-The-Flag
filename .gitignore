@@ -25,3 +25,8 @@ __pycache__/
 *.pyc
 node_modules/
 *.log
+
+# --- Large forensic artifacts (kept locally, not in git) ---
+*.pcapng
+*.pcap
+2025/IDN/BrowserForensic/browser.zip
