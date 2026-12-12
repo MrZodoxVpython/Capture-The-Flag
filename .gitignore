@@ -30,3 +30,6 @@ node_modules/
 *.pcapng
 *.pcap
 2025/IDN/BrowserForensic/browser.zip
+
+# --- Browser forensic profiles (contain real/planted credentials, huge) ---
+**/Acuatiotion/
